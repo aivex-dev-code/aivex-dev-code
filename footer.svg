@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="130" viewBox="0 0 900 130" role="img" aria-label="Thanks for stopping by">
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#3fb950"/><stop offset="1" stop-color="#58a6ff"/></linearGradient><clipPath id="c"><rect width="900" height="130" rx="18"/></clipPath></defs>
+<style>.w1{animation:m 9s linear infinite}.w2{animation:m 14s linear infinite reverse}@keyframes m{from{transform:translateX(0)}to{transform:translateX(-300px)}}</style>
+<g clip-path="url(#c)"><rect width="900" height="130" fill="#05070a"/>
+<g class="w2" opacity=".35"><path d="M0 70 Q75 40 150 70 T300 70 T450 70 T600 70 T750 70 T900 70 T1050 70 T1200 70 V130 H0Z" fill="url(#g)"/></g>
+<g class="w1" opacity=".6"><path d="M0 84 Q75 56 150 84 T300 84 T450 84 T600 84 T750 84 T900 84 T1050 84 T1200 84 V130 H0Z" fill="url(#g)"/></g>
+<text x="450" y="46" text-anchor="middle" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#f0f6fc">Thanks for stopping by!</text>
+<text x="450" y="70" text-anchor="middle" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="14" fill="#8b949e">Uğradığın için teşekkürler. Bir yıldız bırakırsan çok sevinirim.</text></g></svg>
